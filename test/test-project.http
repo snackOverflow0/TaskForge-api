@@ -1,0 +1,26 @@
+### CREATE PROJECT
+POST http://localhost:3000/projects
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOjEsImVtYWlsIjoxLCJyb2xlIjoidXNlciIsImlhdCI6MTc3OTQwMzYwMSwiZXhwIjoxNzc5NDA0NTAxfQ.khF9qNuFElEUI6ZCT0fcDZEqyzeQQpH3dOV3CJGKoBk
+
+{
+  "title": "TaskFlow API",
+  "description": "Backend project"
+}
+
+### GET PROJECTS
+GET http://localhost:3000/projects
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOjEsImVtYWlsIjoxLCJyb2xlIjoidXNlciIsImlhdCI6MTc3OTQwMzYwMSwiZXhwIjoxNzc5NDA0NTAxfQ.khF9qNuFElEUI6ZCT0fcDZEqyzeQQpH3dOV3CJGKoBk
+
+### GET PROJECT BY ID
+GET http://localhost:3000/projects/1
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOjEsImVtYWlsIjoxLCJyb2xlIjoidXNlciIsImlhdCI6MTc3OTQwMzYwMSwiZXhwIjoxNzc5NDA0NTAxfQ.khF9qNuFElEUI6ZCT0fcDZEqyzeQQpH3dOV3CJGKoBk
+
+### UPDATE PROJECT
+PATCH http://localhost:3000/projects
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOjEsImVtYWlsIjoxLCJyb2xlIjoidXNlciIsImlhdCI6MTc3OTQwMzYwMSwiZXhwIjoxNzc5NDA0NTAxfQ.khF9qNuFElEUI6ZCT0fcDZEqyzeQQpH3dOV3CJGKoBk
+
+{
+  "title": "Updated Title"
+}

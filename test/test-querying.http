@@ -1,0 +1,31 @@
+### PAGINATION
+GET http://localhost:3000/tasks?page=1
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOjEsImVtYWlsIjoxLCJyb2xlIjoidXNlciIsImlhdCI6MTc3OTQ1OTIyMCwiZXhwIjoxNzc5NDYwMTIwfQ.X4FYIYWSDuR_Hx9A1YyClXWqiTzFDVaMBlsuUOnF1ec
+
+### PAGINATION
+GET http://localhost:3000/tasks?page=2
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOjEsImVtYWlsIjoxLCJyb2xlIjoidXNlciIsImlhdCI6MTc3OTQ1OTIyMCwiZXhwIjoxNzc5NDYwMTIwfQ.X4FYIYWSDuR_Hx9A1YyClXWqiTzFDVaMBlsuUOnF1ec
+
+### SEARCH
+GET http://localhost:3000/tasks?search=backend
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOjEsImVtYWlsIjoxLCJyb2xlIjoidXNlciIsImlhdCI6MTc3OTQ1OTIyMCwiZXhwIjoxNzc5NDYwMTIwfQ.X4FYIYWSDuR_Hx9A1YyClXWqiTzFDVaMBlsuUOnF1ec
+
+### FILTER TRUE
+GET http://localhost:3000/tasks?completed=true
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOjEsImVtYWlsIjoxLCJyb2xlIjoidXNlciIsImlhdCI6MTc3OTQ1OTIyMCwiZXhwIjoxNzc5NDYwMTIwfQ.X4FYIYWSDuR_Hx9A1YyClXWqiTzFDVaMBlsuUOnF1ec
+
+### FILTER FALSE
+GET http://localhost:3000/tasks?completed=false
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOjEsImVtYWlsIjoxLCJyb2xlIjoidXNlciIsImlhdCI6MTc3OTQ1OTIyMCwiZXhwIjoxNzc5NDYwMTIwfQ.X4FYIYWSDuR_Hx9A1YyClXWqiTzFDVaMBlsuUOnF1ec
+
+### SORT ASC
+GET http://localhost:3000/tasks?sort=asc
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOjEsImVtYWlsIjoxLCJyb2xlIjoidXNlciIsImlhdCI6MTc3OTQ1OTIyMCwiZXhwIjoxNzc5NDYwMTIwfQ.X4FYIYWSDuR_Hx9A1YyClXWqiTzFDVaMBlsuUOnF1ec
+
+### SORT DESC
+GET http://localhost:3000/tasks?sort=desc
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOjEsImVtYWlsIjoxLCJyb2xlIjoidXNlciIsImlhdCI6MTc3OTQ1OTIyMCwiZXhwIjoxNzc5NDYwMTIwfQ.X4FYIYWSDuR_Hx9A1YyClXWqiTzFDVaMBlsuUOnF1ec
+
+### COMBINED
+GET http://localhost:3000/tasks?page=1&search=jwt&completed=false&sort=asc
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOjEsImVtYWlsIjoxLCJyb2xlIjoidXNlciIsImlhdCI6MTc3OTQ1OTIyMCwiZXhwIjoxNzc5NDYwMTIwfQ.X4FYIYWSDuR_Hx9A1YyClXWqiTzFDVaMBlsuUOnF1ec
